@@ -1,0 +1,14 @@
+[project]
+name = "monitor-llm-mem"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "polars",
+    "fastexcel",
+    "xlsxwriter",
+    "paramiko",
+    "orjson>=3.11.4",
+    "pyyaml>=6.0.3",
+]

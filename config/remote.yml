@@ -1,0 +1,8 @@
+remote_config:
+  host: 192.168.124.3
+  port: 22
+  password: null
+  user: yang
+  base_dir: '/home/yang/project/mem-monitor'
+  tool_dir: 'tools'
+  cgroup_dir: '/sys/fs/cgroup/memory/test'

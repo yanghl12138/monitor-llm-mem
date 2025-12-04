@@ -1,0 +1,9 @@
+models:
+  # - name: DeepSeek-V2-Lite
+  #   path: /home/yang/model/DeepSeek-V2-Lite.Q4_K_M.gguf
+  # - name: Qwen1.5-MoE-A2.7B-Chat
+  #   path: Qwen1.5-MoE-A2.7B-Chat-Q4_K_M.gguf
+  - name: Llama-2-7b-chat
+    path: /home/yang/model/llama-2-7b-chat.Q4_K_M.gguf
+  - name: DeepSeek-R1-Distill-Llama-8B
+    path: /home/yang/model/DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf
